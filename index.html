@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>גלית לוי — קוסמטיקאית ברחובות | טיפולי פנים ומניקור</title>
+<meta name="description" content="גלית לוי, קוסמטיקאית ברחובות. טיפולי פנים, מניקור ולק ג'ל בקליניקה ביתית. יחס אישי ותוצאות אמיתיות. לקביעת תור: 050-8805644">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Heebo:wght@300;400&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HealthAndBeautyBusiness",
+  "name": "גלית לוי קוסמטיקאית",
+  "description": "קוסמטיקאית ברחובות — טיפולי פנים, מניקור, לק ג'ל",
+  "telephone": "0508805644",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "שדרות פנחס בן דוד קפרא 1",
+    "addressLocality": "רחובות",
+    "addressCountry": "IL"
+  }
+}
+</script>
+<style>
+:root{
+  --bg:#f7f3ee;
+  --surface:#ede7de;
+  --text:#2d2420;
+  --muted:#9e8a7e;
+  --accent:#b8896e;
+  --divider:rgba(45,36,32,0.08);
+  --white:#fff;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:"Heebo",sans-serif;
+  font-weight:300;
+  line-height:2.0;
+  -webkit-font-smoothing:antialiased;
+  position:relative;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:9999;
+  opacity:.03;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+h1,h2,h3{
+  font-family:"Cormorant Garamond",serif;
+  font-weight:300;
+  letter-spacing:1px;
+  line-height:1.2;
+}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.section{padding:120px 0}
+.eyebrow{
+  font-family:"Heebo",sans-serif;
+  font-weight:400;
+  font-size:13px;
+  letter-spacing:3px;
+  color:var(--accent);
+  text-transform:uppercase;
+  margin-bottom:18px;
+}
+
+/* Buttons */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  font-family:"Heebo",sans-serif;
+  font-weight:400;
+  font-size:15px;
+  letter-spacing:.5px;
+  padding:15px 34px;
+  border-radius:3px;
+  background:var(--accent);
+  color:var(--white);
+  border:1px solid var(--accent);
+  cursor:pointer;
+  min-height:48px;
+  transition:background .65s var(--ease),transform .65s var(--ease),box-shadow .65s var(--ease);
+}
+.btn:hover{background:#a6785e;box-shadow:0 14px 34px rgba(184,137,110,.28);transform:translateY(-2px)}
+.btn-ghost{
+  background:transparent;color:var(--text);border:1px solid var(--divider);
+}
+.btn-ghost:hover{background:var(--surface);box-shadow:none;border-color:var(--accent)}
+
+/* Navbar */
+.nav{
+  position:fixed;top:0;left:0;right:0;z-index:1000;
+  background:transparent;
+  border-bottom:1px solid transparent;
+  transition:background .65s var(--ease),border-color .65s var(--ease),box-shadow .65s var(--ease);
+}
+.nav.scrolled{
+  background:var(--bg);
+  border-bottom:1px solid var(--accent);
+  border-bottom-color:rgba(184,137,110,.25);
+  box-shadow:0 1px 20px rgba(45,36,32,.04);
+}
+.nav-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:18px 24px;max-width:1120px;margin:0 auto;
+}
+.logo{line-height:1.1}
+.logo-name{font-family:"Cormorant Garamond",serif;font-weight:400;font-size:26px;letter-spacing:1px}
+.logo-sub{font-family:"Heebo",sans-serif;font-weight:300;font-size:12px;letter-spacing:2px;color:var(--muted)}
+.nav-actions{display:flex;align-items:center;gap:18px}
+.nav-wa{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;transition:background .65s var(--ease)}
+.nav-wa:hover{background:var(--surface)}
+.nav-wa svg{width:24px;height:24px;fill:var(--accent)}
+
+/* Hero */
+.hero{
+  position:relative;
+  min-height:100dvh;
+  display:flex;
+  align-items:center;
+  background:linear-gradient(160deg,#f7f3ee 0%,#f3ede5 55%,#ede7de 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:.03;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.hero-inner{
+  position:relative;z-index:2;
+  max-width:760px;margin:0 auto;padding:120px 24px 90px;
+  text-align:center;
+  opacity:0;
+  animation:heroFade .8s var(--ease) .15s forwards;
+}
+@keyframes heroFade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.hero h1{
+  font-size:clamp(40px,7vw,76px);
+  font-weight:300;
+  margin-bottom:22px;
+}
+.hero-seo{
+  display:block;
+  font-family:"Cormorant Garamond",serif;
+  font-style:italic;
+  font-size:clamp(20px,3vw,30px);
+  color:var(--accent);
+  letter-spacing:.5px;
+  margin-top:14px;
+}
+.hero-sub{
+  font-size:17px;color:var(--muted);max-width:480px;margin:0 auto 40px;
+}
+.petal{
+  position:absolute;top:90px;left:48px;z-index:1;
+  width:120px;height:120px;
+  animation:floatPetal 6s ease-in-out infinite;
+  opacity:.6;
+}
+@keyframes floatPetal{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-12px) rotate(4deg)}}
+.petal svg{width:100%;height:100%}
+.petal path,.petal line{stroke:var(--accent);stroke-width:1;fill:none}
+
+/* About */
+.about{background:var(--bg)}
+.about-inner{max-width:740px;margin:0 auto;text-align:center}
+.about h2{font-size:clamp(30px,4.5vw,46px);margin-bottom:32px}
+.about p{font-size:18px;color:var(--text);margin-bottom:28px}
+.about .lead{color:var(--muted)}
+.philosophy{
+  font-family:"Cormorant Garamond",serif;
+  font-style:italic;
+  font-size:clamp(24px,3.4vw,34px);
+  color:var(--accent);
+  letter-spacing:.5px;
+  margin:14px 0;
+}
+.rose-divider{display:flex;justify-content:center;margin:40px 0}
+.rose-divider svg{width:56px;height:56px}
+.rose-divider path,.rose-divider line{stroke:var(--accent);stroke-width:1;fill:none}
+
+/* Treatments */
+.treatments{background:var(--bg)}
+.head{text-align:center;max-width:620px;margin:0 auto 70px}
+.head h2{font-size:clamp(30px,4.5vw,46px);margin-bottom:16px}
+.head p{color:var(--muted);font-size:16px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.card{
+  background:var(--surface);
+  border-radius:4px;
+  padding:40px 34px;
+  border-right:2px solid transparent;
+  transition:border-color .65s var(--ease),box-shadow .65s var(--ease),transform .65s var(--ease);
+}
+.card:hover{
+  border-right:2px solid var(--accent);
+  box-shadow:0 22px 50px rgba(45,36,32,.08);
+  transform:translateY(-4px);
+}
+.card h3{font-size:25px;margin-bottom:14px}
+.card p{color:var(--muted);font-size:15px;line-height:1.85}
+
+/* Experience */
+.experience{background:var(--surface)}
+.steps{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative;
+  max-width:920px;margin:0 auto;
+}
+.steps::before{
+  content:"";position:absolute;top:30px;right:16%;left:16%;height:1px;
+  background:var(--divider);z-index:0;
+}
+.step{position:relative;z-index:1;text-align:center;padding:0 24px}
+.step-num{
+  width:60px;height:60px;border-radius:50%;
+  background:var(--bg);border:1px solid var(--accent);
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 26px;
+  font-family:"Cormorant Garamond",serif;font-size:26px;color:var(--accent);
+}
+.step h3{font-size:24px;margin-bottom:12px}
+.step p{color:var(--muted);font-size:15px;line-height:1.85}
+
+/* Testimonials */
+.testimonials{background:var(--bg)}
+.t-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.t-card{
+  background:var(--surface);border-radius:4px;padding:40px 34px;
+  display:flex;flex-direction:column;
+}
+.t-card .quote{
+  font-family:"Cormorant Garamond",serif;font-style:italic;
+  font-size:18px;line-height:1.7;color:var(--text);margin-bottom:24px;flex:1;
+}
+.t-line{width:40px;height:1px;background:var(--accent);margin-bottom:18px}
+.t-author{font-family:"Heebo",sans-serif;font-weight:400;font-size:14px;color:var(--muted);letter-spacing:.5px}
+
+/* FAQ */
+.faq{background:var(--surface)}
+.faq-list{max-width:760px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--divider)}
+.faq-q{
+  width:100%;text-align:right;background:none;border:none;cursor:pointer;
+  display:flex;align-items:center;justify-content:space-between;gap:20px;
+  padding:28px 4px;
+  font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:400;color:var(--text);
+  min-height:48px;
+}
+.faq-icon{
+  flex-shrink:0;width:22px;height:22px;position:relative;
+  transition:transform .35s var(--ease);
+}
+.faq-icon::before,.faq-icon::after{
+  content:"";position:absolute;top:50%;left:0;right:0;height:1px;background:var(--accent);
+}
+.faq-icon::after{transform:rotate(90deg);transition:transform .35s var(--ease)}
+.faq-item.open .faq-icon::after{transform:rotate(0)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.faq-a p{padding:0 4px 28px;color:var(--muted);font-size:16px;line-height:1.9}
+
+/* Contact */
+.contact{background:var(--bg);text-align:center}
+.contact-inner{max-width:680px;margin:0 auto}
+.contact h2{font-size:clamp(30px,4.8vw,50px);margin-bottom:30px;line-height:1.25}
+.contact .btn{margin-bottom:22px}
+.contact-phone{display:block;color:var(--muted);font-size:15px;margin-bottom:46px}
+.contact-phone a{color:var(--accent)}
+.contact-meta{display:flex;justify-content:center;gap:50px;flex-wrap:wrap;color:var(--muted);font-size:14px;line-height:1.8}
+.contact-meta strong{display:block;font-family:"Cormorant Garamond",serif;font-size:18px;font-weight:400;color:var(--text);letter-spacing:.5px;margin-bottom:4px}
+
+/* Footer */
+.footer{background:var(--surface);padding:44px 24px;text-align:center;border-top:1px solid var(--divider)}
+.footer p{color:var(--muted);font-size:13px;letter-spacing:1px;line-height:2}
+.footer .built{color:var(--accent)}
+
+/* Animations */
+.animate-in{opacity:0;transform:translateY(18px);transition:opacity .65s var(--ease),transform .65s var(--ease)}
+.animate-in.shown{opacity:1;transform:none}
+
+@media (max-width:900px){
+  .grid,.t-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr;gap:48px}
+  .steps::before{display:none}
+}
+@media (max-width:640px){
+  .section{padding:84px 0}
+  .wrap,.nav-inner,.hero-inner{padding-left:24px;padding-right:24px}
+  .petal{width:80px;height:80px;top:80px;left:20px}
+  .logo-name{font-size:22px}
+  .contact .btn{width:100%}
+  .contact-meta{gap:30px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  .animate-in{opacity:1;transform:none}
+  .hero-inner{opacity:1}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a class="logo" href="#">
+      <div class="logo-name">גלית לוי</div>
+      <div class="logo-sub">קוסמטיקאית</div>
+    </a>
+    <div class="nav-actions">
+      <a class="nav-wa" href="https://wa.me/972508805644" target="_blank" rel="noopener" aria-label="וואטסאפ">
+        <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.041zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+      </a>
+      <a class="btn" href="https://wa.me/972508805644" target="_blank" rel="noopener">לקביעת תור</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="petal" aria-hidden="true">
+    <svg viewBox="0 0 100 100">
+      <path d="M50 88 C50 60 50 40 50 18"/>
+      <path d="M50 40 C30 34 20 18 26 4 C42 8 50 24 50 40Z"/>
+      <path d="M50 40 C70 34 80 18 74 4 C58 8 50 24 50 40Z"/>
+      <path d="M50 58 C34 54 24 42 28 30 C42 34 50 46 50 58Z"/>
+      <path d="M50 58 C66 54 76 42 72 30 C58 34 50 46 50 58Z"/>
+    </svg>
+  </div>
+  <div class="hero-inner">
+    <p class="eyebrow">קליניקה ביתית · רחובות</p>
+    <h1>העור שלך מדבר — אנחנו מקשיבים
+      <span class="hero-seo">קוסמטיקאית ברחובות</span>
+    </h1>
+    <p class="hero-sub">גלית לוי, קוסמטיקאית | קליניקה ביתית ברחובות</p>
+    <a class="btn" href="https://wa.me/972508805644" target="_blank" rel="noopener">קבעי תור</a>
+  </div>
+</header>
+
+<section class="section about">
+  <div class="wrap about-inner">
+    <p class="eyebrow animate-in">קצת עליי</p>
+    <h2 class="animate-in">אני גלית</h2>
+    <p class="lead animate-in">אני מאמינה שטיפול בעור הוא לא סתם שגרה — הוא זמן שאת מקדישה לעצמך. בקליניקה שלי בבית, כל לקוחה מקבלת יחס אישי, קשב מלא, וטיפול שבאמת מתאים לה.</p>
+    <div class="rose-divider animate-in" aria-hidden="true">
+      <svg viewBox="0 0 100 100">
+        <path d="M50 88 C50 60 50 40 50 18"/>
+        <path d="M50 40 C30 34 20 18 26 4 C42 8 50 24 50 40Z"/>
+        <path d="M50 40 C70 34 80 18 74 4 C58 8 50 24 50 40Z"/>
+        <path d="M50 58 C34 54 24 42 28 30 C42 34 50 46 50 58Z"/>
+        <path d="M50 58 C66 54 76 42 72 30 C58 34 50 46 50 58Z"/>
+      </svg>
+    </div>
+    <p class="philosophy animate-in">טיפוח שמתחיל מתשומת לב</p>
+  </div>
+</section>
+
+<section class="section treatments">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow animate-in">הטיפולים</p>
+      <h2 class="animate-in">טיפולים מותאמים לעור שלך</h2>
+      <p class="animate-in">כל טיפול מתחיל באבחון אישי ונבנה סביב מה שהעור שלך צריך</p>
+    </div>
+    <div class="grid">
+      <div class="card animate-in"><h3>טיפול פנים קלאסי</h3><p>אבחון, ניקוי, פילינג ומסכה — שגרה מלאה שמחזירה לעור רעננות וזוהר.</p></div>
+      <div class="card animate-in"><h3>טיפול אנטי-אייג'ינג</h3><p>החדרת לחות, מיצוק ובהירות — לעור נראה צעיר, חלק ומלא חיים.</p></div>
+      <div class="card animate-in"><h3>טיפול לאקנה ועור שמנוני</h3><p>ניקוי עמוק והסדרת ייצור השומן, להרגעה ואיזון של עור בעייתי.</p></div>
+      <div class="card animate-in"><h3>מניקור קלאסי</h3><p>עיצוב ועיבוד כל הציפורניים, בעבודה מוקפדת ונקייה.</p></div>
+      <div class="card animate-in"><h3>לק ג'ל</h3><p>לק ג'ל עמיד ברמה גבוהה, בגימור חלק ומבריק שנשאר יפה לאורך זמן.</p></div>
+      <div class="card animate-in"><h3>טיפולי יופי נוספים</h3><p>מגוון טיפולים נוספים שנבחר יחד לאחר ייעוץ והתאמה אישית.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section experience">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow animate-in">החוויה</p>
+      <h2 class="animate-in">איך זה מרגיש לבוא אליי</h2>
+    </div>
+    <div class="steps">
+      <div class="step animate-in"><div class="step-num">1</div><h3>ייעוץ אישי</h3><p>שיחה קצרה לפני הטיפול כדי להבין את צרכי העור שלך.</p></div>
+      <div class="step animate-in"><div class="step-num">2</div><h3>טיפול בקצב שלך</h3><p>ביד מנוסה ועם מוצרים איכותיים, בסביבה שקטה ונוחה.</p></div>
+      <div class="step animate-in"><div class="step-num">3</div><h3>עור שמתחדש</h3><p>תוצאות ניכרות, והמשך ליווי לתחזוקה נכונה.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section testimonials">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow animate-in">ממליצות</p>
+      <h2 class="animate-in">מה אומרות הלקוחות</h2>
+    </div>
+    <div class="t-grid">
+      <div class="t-card animate-in">
+        <p class="quote">כבר שנים אני לקוחה של גלית. הטיפול פנים שלה לא מתאים לשום מקום אחר — היחס האישי, הידיים הקלות, והתוצאות. ממש ממליצה.</p>
+        <div class="t-line"></div>
+        <div class="t-author">שירה מ. · רחובות</div>
+      </div>
+      <div class="t-card animate-in">
+        <p class="quote">הגעתי עם עור בעייתי ולא ידעתי למי לפנות. גלית הסבירה, עשתה טיפול מדויק, וניכרה שיפור אמיתי. מגיעה אליה כבר חצי שנה.</p>
+        <div class="t-line"></div>
+        <div class="t-author">מאיה ל. · נס ציונה</div>
+      </div>
+      <div class="t-card animate-in">
+        <p class="quote">המקום שקט, נקי, ומרגיש ממש ביתי. לא מוכנה להחליף.</p>
+        <div class="t-line"></div>
+        <div class="t-author">תמר כ. · רחובות</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section faq">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow animate-in">שאלות נפוצות</p>
+      <h2 class="animate-in">כל מה שרצית לדעת</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item animate-in">
+        <button class="faq-q">מה מתאים לעור שלי?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><p>בכל ביקור ראשון נעשה ייעוץ קצר כדי להבין את סוג העור ואת מה שאת מחפשת. הטיפול מותאם אישית.</p></div>
+      </div>
+      <div class="faq-item animate-in">
+        <button class="faq-q">האם הטיפול כואב?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><p>לא. הטיפולים עדינים ומרגיעים. ניקוי קומדונים עשוי לגרום לאי-נוחות קלה, אבל הכל נעשה בעדינות.</p></div>
+      </div>
+      <div class="faq-item animate-in">
+        <button class="faq-q">כמה פעמים בחודש כדאי לבוא?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><p>לעור רגיל — פעם בחודש. לעור עם בעיות ספציפיות — פעמיים, לפחות בתחילת הטיפול.</p></div>
+      </div>
+      <div class="faq-item animate-in">
+        <button class="faq-q">איך קובעים תור?<span class="faq-icon" aria-hidden="true"></span></button>
+        <div class="faq-a"><p>הדרך הפשוטה ביותר היא וואטסאפ. אענה בהקדם ונמצא מועד נוח.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section contact">
+  <div class="wrap contact-inner">
+    <p class="eyebrow animate-in">צרי קשר</p>
+    <h2 class="animate-in">אשמח לפגוש אותך ולתת לעור שלך את הטיפול שהוא צריך</h2>
+    <a class="btn animate-in" href="https://wa.me/972508805644" target="_blank" rel="noopener">שלחי הודעה בוואטסאפ</a>
+    <span class="contact-phone animate-in">או בטלפון <a href="tel:0508805644">050-8805644</a></span>
+    <div class="contact-meta animate-in">
+      <div><strong>כתובת</strong>שדרות פנחס בן דוד קפרא 1<br>רחובות · קליניקה ביתית</div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>גלית לוי · קוסמטיקאית · רחובות · © 2026</p>
+  <p class="built">Built by Bar · 0542495650</p>
+</footer>
+
+<script>
+const nav=document.getElementById("nav");
+const onScroll=()=>nav.classList.toggle("scrolled",window.scrollY>40);
+window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+
+const io=new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){e.target.classList.add("shown");io.unobserve(e.target)}
+  });
+},{threshold:.12});
+document.querySelectorAll(".animate-in").forEach((el,i)=>{
+  el.style.transitionDelay=(i%6*0.12)+"s";
+  io.observe(el);
+});
+
+document.querySelectorAll(".faq-q").forEach(q=>{
+  q.addEventListener("click",()=>{
+    const item=q.parentElement;
+    const ans=q.nextElementSibling;
+    const open=item.classList.contains("open");
+    document.querySelectorAll(".faq-item.open").forEach(o=>{
+      o.classList.remove("open");o.querySelector(".faq-a").style.maxHeight=null;
+    });
+    if(!open){item.classList.add("open");ans.style.maxHeight=ans.scrollHeight+"px"}
+  });
+});
+</script>
+</body>
+</html>
